@@ -1,5 +1,7 @@
 # registeryourart.online
 
-Redirects registeryourart.online (and www.registeryourart.online) to [registeryourart.com](https://registeryourart.com), the website of RYA (Register Your Art). Published with GitHub Pages by `.github/workflows/pages.yml`.
+This address leads to **[registeryourart.com](https://registeryourart.com)**, the home of RYA (Register Your Art): condition reports for artworks, on the iPhone.
 
-Setup: Settings → Pages → Source: GitHub Actions; Custom domain: `registeryourart.online`. DNS at the registrar: `A` records for `registeryourart.online` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; `CNAME` for `www` → `visuology.github.io`.
+*Know how it arrived. Prove how it left.*
+
+Designed and built by [Jeroen Lavèn](https://visuology.nl), developed with Kunstinstituut Melly.
